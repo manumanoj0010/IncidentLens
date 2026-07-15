@@ -1,0 +1,34 @@
+{
+  "alert_id": "ALT-2024-0115-0847",
+  "timestamp": "2024-01-15T08:41:10.012Z",
+  "severity": "critical",
+  "source": "datadog",
+  "service": "payroll-api",
+  "title": "Payroll API Health Check Failed",
+  "description": "Service payroll-api failed health checks for 2 consecutive intervals. Response time exceeded 5000ms threshold.",
+  "metric": "service.health_check.response_time",
+  "threshold": 5000,
+  "actual_value": 5001,
+  "unit": "ms",
+  "tags": ["team:payroll", "env:production", "priority:p1"],
+  "escalation": {
+    "pagerduty_incident": "PD-2024-0115-002",
+    "notified": ["#payroll-alerts", "#sre-oncall"],
+    "acknowledged_by": null,
+    "acknowledged_at": null
+  },
+  "related_alerts": [
+    {
+      "alert_id": "ALT-2024-0115-0845",
+      "timestamp": "2024-01-15T08:40:58.000Z",
+      "title": "MongoDB Slow Query Detected",
+      "severity": "warning"
+    },
+    {
+      "alert_id": "ALT-2024-0115-0848",
+      "timestamp": "2024-01-15T08:41:18.000Z",
+      "title": "Payroll Worker Job Failed",
+      "severity": "critical"
+    }
+  ]
+}

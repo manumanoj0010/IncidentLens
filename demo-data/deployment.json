@@ -1,0 +1,23 @@
+{
+  "event": "deployment",
+  "timestamp": "2024-01-15T08:38:05.234Z",
+  "service": "mongo-connector",
+  "version": "2.4.1",
+  "previous_version": "2.3.8",
+  "environment": "production",
+  "deployer": "ci-bot",
+  "commit": "a3f7c2d",
+  "changelog": [
+    "Updated connection pooling configuration",
+    "Changed default timeout from 10s to 5s",
+    "Added retry logic for transient failures",
+    "Bumped MongoDB driver to 5.2.0"
+  ],
+  "rollback_available": true,
+  "canary_percentage": 0,
+  "strategy": "rolling-update",
+  "replicas": 3,
+  "health_check_path": "/health",
+  "status": "completed",
+  "duration_seconds": 26
+}
